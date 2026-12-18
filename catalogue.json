@@ -1,7 +1,7 @@
 {
   "page": "appli",
   "titre": "Pieuvriste Mini",
-  "misAJour": "2026-12-18T18:59:06.243Z",
+  "misAJour": "2026-12-18T19:24:44.091Z",
   "applis": [
     {
       "id": "pieuvriste-mini",
@@ -14,15 +14,15 @@
       "fichiers": {
         "windows": {
           "url": "https://github.com/jeromeolivierrousseau/pieuvriste-mini/releases/download/v1/pieuvriste-mini-v1-windows.exe",
-          "taille": 103029987
+          "taille": 103030422
         },
         "android": {
           "url": "https://github.com/jeromeolivierrousseau/pieuvriste-mini/releases/download/v1/pieuvriste-mini-v1-android.apk",
-          "taille": 2181574
+          "taille": 2182418
         },
         "notice": {
           "url": "https://github.com/jeromeolivierrousseau/pieuvriste-mini/releases/download/v1/pieuvriste-mini-v1-notice.pdf",
-          "taille": 4565067
+          "taille": 4563944
         }
       }
     }
