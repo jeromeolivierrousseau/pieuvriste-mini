@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect x="16" y="16" width="480" height="480" rx="96" fill="#ffffff"/><rect x="16" y="16" width="480" height="480" rx="96" fill="none" stroke="#d9e9eb" stroke-width="14"/>
+  <g transform="translate(166,34) scale(4.500)"><g stroke="#f2910d" stroke-width="3" fill="none" stroke-linecap="round"><path d="M20 20C10 20 12 8 4 7M20 20C10 22 10 22 3 21M20 20C12 24 12 33 6 35M20 20C30 20 28 8 36 7M20 20C30 22 30 22 37 21M20 20C28 24 28 33 34 35M20 20V38"/></g><circle cx="20" cy="18" r="9" fill="#f2910d"/><path d="M21 12L16.500 19H20L19 24L24 17H20.500Z" fill="#ffffff"/></g>
+  <text x="256" y="322" text-anchor="middle" font-family="'Bahnschrift SemiBold Condensed','Bahnschrift','Arial Narrow',Arial,sans-serif" font-weight="bold" font-size="128" fill="#2f5fb3" textLength="424" lengthAdjust="spacingAndGlyphs">Pieuvriste</text>
+  <text x="316" y="418" text-anchor="middle" font-family="'Segoe Script','Brush Script MT',cursive" font-weight="bold" font-size="98" fill="#006978" transform="rotate(-8 316 400)">mini</text>
+  <g transform="translate(116,452)"><rect width="40" height="16" rx="4" fill="#f2910d"/><rect x="48" width="40" height="16" rx="4" fill="#2f6fde"/><rect x="96" width="40" height="16" rx="4" fill="#c2410c"/><rect x="144" width="40" height="16" rx="4" fill="#1d9ea8"/><rect x="192" width="40" height="16" rx="4" fill="#95aa3d"/><rect x="240" width="40" height="16" rx="4" fill="#7e57c2"/></g>
+</svg>

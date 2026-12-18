@@ -1,0 +1,34 @@
+{
+  "page": "appli",
+  "titre": "Pieuvriste Mini",
+  "misAJour": "2026-12-18T12:14:44.961Z",
+  "applis": [
+    {
+      "id": "pieuvriste-mini",
+      "nom": "Pieuvriste Mini",
+      "version": "V1",
+      "date": "18/12/2026",
+      "description": "Concevoir et fabriquer des pieuvres électriques : plan du logement, gaines, longueurs, matériel, tableau.",
+      "nouveautes": "",
+      "logo": "logo.svg",
+      "fichiers": {
+        "windows": {
+          "url": "https://github.com/jeromeolivierrousseau/pieuvriste-mini/releases/download/v1/pieuvriste-mini-v1-windows.exe",
+          "taille": 103019818
+        },
+        "android": {
+          "url": "https://github.com/jeromeolivierrousseau/pieuvriste-mini/releases/download/v1/pieuvriste-mini-v1-android.apk",
+          "taille": 2166174
+        },
+        "html": {
+          "url": "app/",
+          "taille": 3203618
+        },
+        "notice": {
+          "url": "https://github.com/jeromeolivierrousseau/pieuvriste-mini/releases/download/v1/pieuvriste-mini-v1-notice.pdf",
+          "taille": 4521638
+        }
+      }
+    }
+  ]
+}
