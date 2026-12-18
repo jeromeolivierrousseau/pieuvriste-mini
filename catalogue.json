@@ -1,7 +1,7 @@
 {
   "page": "appli",
   "titre": "Pieuvriste Mini",
-  "misAJour": "2026-12-18T20:59:20.881Z",
+  "misAJour": "2026-12-18T21:20:49.998Z",
   "applis": [
     {
       "id": "pieuvriste-mini",
@@ -9,24 +9,24 @@
       "version": "V1",
       "date": "18/12/2026",
       "description": "Concevoir et fabriquer des pieuvres électriques : plan du logement, gaines, longueurs, matériel, tableau.",
-      "nouveautes": "Spots encastrés (comptés par tranche de 300 VA comme le veut la norme) et prise TV, à la demande d'un collègue.",
+      "nouveautes": "Terre commune au choix, poussoir de bouche VMC (BP VMC) relié à sa bouche de 4 façons, et bouche à pile (BH) liée à son poussoir par 2 fils.",
       "logo": "logo.svg",
       "fichiers": {
         "windows": {
           "url": "https://github.com/jeromeolivierrousseau/pieuvriste-mini/releases/download/v1/pieuvriste-mini-v1-windows.exe",
-          "taille": 103031968
+          "taille": 103032066
         },
         "android": {
           "url": "https://github.com/jeromeolivierrousseau/pieuvriste-mini/releases/download/v1/pieuvriste-mini-v1-android.apk",
-          "taille": 2184834
+          "taille": 2185046
         },
         "mac": {
           "url": "https://github.com/jeromeolivierrousseau/pieuvriste-mini/releases/download/v1/pieuvriste-mini-v1-mac.dmg",
-          "taille": 229626197
+          "taille": 229630675
         },
         "notice": {
           "url": "https://github.com/jeromeolivierrousseau/pieuvriste-mini/releases/download/v1/pieuvriste-mini-v1-notice.pdf",
-          "taille": 4579998
+          "taille": 4566768
         },
         "iphone": {
           "url": "pieuvriste-mini.mobileconfig",
