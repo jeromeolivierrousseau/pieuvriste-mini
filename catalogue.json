@@ -1,7 +1,7 @@
 {
   "page": "appli",
   "titre": "Pieuvriste Mini",
-  "misAJour": "2026-12-18T21:20:49.998Z",
+  "misAJour": "2026-12-18T21:39:28.454Z",
   "applis": [
     {
       "id": "pieuvriste-mini",
@@ -9,24 +9,24 @@
       "version": "V1",
       "date": "18/12/2026",
       "description": "Concevoir et fabriquer des pieuvres électriques : plan du logement, gaines, longueurs, matériel, tableau.",
-      "nouveautes": "Terre commune au choix, poussoir de bouche VMC (BP VMC) relié à sa bouche de 4 façons, et bouche à pile (BH) liée à son poussoir par 2 fils.",
+      "nouveautes": "Terre commune au choix, poussoir de bouche VMC (BP VMC) et bouche à pile (BH), ponts entre lampes de commandes différentes.",
       "logo": "logo.svg",
       "fichiers": {
         "windows": {
           "url": "https://github.com/jeromeolivierrousseau/pieuvriste-mini/releases/download/v1/pieuvriste-mini-v1-windows.exe",
-          "taille": 103032066
+          "taille": 103032371
         },
         "android": {
           "url": "https://github.com/jeromeolivierrousseau/pieuvriste-mini/releases/download/v1/pieuvriste-mini-v1-android.apk",
-          "taille": 2185046
+          "taille": 2185306
         },
         "mac": {
           "url": "https://github.com/jeromeolivierrousseau/pieuvriste-mini/releases/download/v1/pieuvriste-mini-v1-mac.dmg",
-          "taille": 229630675
+          "taille": 229631287
         },
         "notice": {
           "url": "https://github.com/jeromeolivierrousseau/pieuvriste-mini/releases/download/v1/pieuvriste-mini-v1-notice.pdf",
-          "taille": 4566768
+          "taille": 4565290
         },
         "iphone": {
           "url": "pieuvriste-mini.mobileconfig",
