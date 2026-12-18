@@ -1,32 +1,32 @@
 {
   "page": "appli",
   "titre": "Pieuvriste Mini",
-  "misAJour": "2026-12-18T22:08:36.412Z",
+  "misAJour": "2026-12-18T22:39:10.541Z",
   "applis": [
     {
       "id": "pieuvriste-mini",
       "nom": "Pieuvriste Mini",
-      "version": "V1",
+      "version": "V1.1",
       "date": "18/12/2026",
       "description": "Concevoir et fabriquer des pieuvres électriques : plan du logement, gaines, longueurs, matériel, tableau.",
-      "nouveautes": "Ponts : bouton juste sous « Proposer les pieuvres », chaîne la plus courte (2 gaines au plus par lampe), lampes de commandes différentes. Appareils ajoutés branchés tout seuls sur leur pieuvre.",
+      "nouveautes": "V1.1 : ponts juste sous « Proposer les pieuvres », chaîne la plus courte (2 gaines au plus par lampe), lampes de commandes différentes ; appareils ajoutés branchés sur leur pieuvre ; numéro de version affiché.",
       "logo": "logo.svg",
       "fichiers": {
         "windows": {
-          "url": "https://github.com/jeromeolivierrousseau/pieuvriste-mini/releases/download/v1/pieuvriste-mini-v1-windows.exe",
-          "taille": 103032936
+          "url": "https://github.com/jeromeolivierrousseau/pieuvriste-mini/releases/download/v1-1/pieuvriste-mini-v1-1-windows.exe",
+          "taille": 103033012
         },
         "android": {
-          "url": "https://github.com/jeromeolivierrousseau/pieuvriste-mini/releases/download/v1/pieuvriste-mini-v1-android.apk",
-          "taille": 2186346
+          "url": "https://github.com/jeromeolivierrousseau/pieuvriste-mini/releases/download/v1-1/pieuvriste-mini-v1-1-android.apk",
+          "taille": 2186514
         },
         "mac": {
-          "url": "https://github.com/jeromeolivierrousseau/pieuvriste-mini/releases/download/v1/pieuvriste-mini-v1-mac.dmg",
-          "taille": 229627897
+          "url": "https://github.com/jeromeolivierrousseau/pieuvriste-mini/releases/download/v1-1/pieuvriste-mini-v1-1-mac.dmg",
+          "taille": 229632032
         },
         "notice": {
-          "url": "https://github.com/jeromeolivierrousseau/pieuvriste-mini/releases/download/v1/pieuvriste-mini-v1-notice.pdf",
-          "taille": 4564190
+          "url": "https://github.com/jeromeolivierrousseau/pieuvriste-mini/releases/download/v1-1/pieuvriste-mini-v1-1-notice.pdf",
+          "taille": 4565083
         },
         "iphone": {
           "url": "pieuvriste-mini.mobileconfig",
