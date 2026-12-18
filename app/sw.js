@@ -1,4 +1,4 @@
-const C = 'appli-pieuvriste-mini-7d62f63f73', F = ['./', './index.html', './manifest.json', './icone.png'];
+const C = 'appli-pieuvriste-mini-e4825e9e36', F = ['./', './index.html', './manifest.json', './icone.png'];
 self.addEventListener('install', e => { self.skipWaiting(); e.waitUntil(caches.open(C).then(c => c.addAll(F))); });
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(k => Promise.all(k.filter(n => n !== C).map(n => caches.delete(n)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', e => { if (e.request.method !== 'GET' || !e.request.url.startsWith(self.location.origin)) return;
