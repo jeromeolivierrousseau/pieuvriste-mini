@@ -1,0 +1,16 @@
+{
+  "name": "Pieuvriste Mini",
+  "short_name": "Pieuvriste Mini",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": [
+    {
+      "src": "icone.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
