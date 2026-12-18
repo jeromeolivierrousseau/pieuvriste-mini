@@ -1,7 +1,7 @@
 {
   "page": "appli",
   "titre": "Pieuvriste Mini",
-  "misAJour": "2026-12-18T21:39:28.454Z",
+  "misAJour": "2026-12-18T22:08:36.412Z",
   "applis": [
     {
       "id": "pieuvriste-mini",
@@ -9,24 +9,24 @@
       "version": "V1",
       "date": "18/12/2026",
       "description": "Concevoir et fabriquer des pieuvres électriques : plan du logement, gaines, longueurs, matériel, tableau.",
-      "nouveautes": "Terre commune au choix, poussoir de bouche VMC (BP VMC) et bouche à pile (BH), ponts entre lampes de commandes différentes.",
+      "nouveautes": "Ponts : bouton juste sous « Proposer les pieuvres », chaîne la plus courte (2 gaines au plus par lampe), lampes de commandes différentes. Appareils ajoutés branchés tout seuls sur leur pieuvre.",
       "logo": "logo.svg",
       "fichiers": {
         "windows": {
           "url": "https://github.com/jeromeolivierrousseau/pieuvriste-mini/releases/download/v1/pieuvriste-mini-v1-windows.exe",
-          "taille": 103032371
+          "taille": 103032936
         },
         "android": {
           "url": "https://github.com/jeromeolivierrousseau/pieuvriste-mini/releases/download/v1/pieuvriste-mini-v1-android.apk",
-          "taille": 2185306
+          "taille": 2186346
         },
         "mac": {
           "url": "https://github.com/jeromeolivierrousseau/pieuvriste-mini/releases/download/v1/pieuvriste-mini-v1-mac.dmg",
-          "taille": 229631287
+          "taille": 229627897
         },
         "notice": {
           "url": "https://github.com/jeromeolivierrousseau/pieuvriste-mini/releases/download/v1/pieuvriste-mini-v1-notice.pdf",
-          "taille": 4565290
+          "taille": 4564190
         },
         "iphone": {
           "url": "pieuvriste-mini.mobileconfig",
